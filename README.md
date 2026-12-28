@@ -15,6 +15,7 @@ A collection of small, standalone **ViceHook / ModMenu (Kerosene ABI)** single-p
 | **Let Go** | [`let-go/`](let-go/) | Prevents stuck sweat / clock-speed issues |
 | **No HUD** | [`no-hud/`](no-hud/) | Toggles HUD visibility off |
 | **Steady Hands** | [`steady-hands/`](steady-hands/) | Fixes hidden/floating weapons and stuck weapon swaps |
+| **Street Race** | [`street-race/`](street-race/) | Shareable plain-text tracks, solo time trials, and community UDP host/join lobby |
 | **Tactical Optics** | [`tactical-optics/`](tactical-optics/) | Toggleable Night Vision & Thermal optic overlays (`F8`) with live contact rangefinder |
 | **Way Out** | [`way-out/`](way-out/) | Black-screen rescue and hold-to-escape utility |
 
