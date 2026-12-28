@@ -6,6 +6,7 @@ A collection of small, standalone **ViceHook / ModMenu (Kerosene ABI)** single-p
 
 | Mod | Folder | What it does |
 |---|---|---|
+| **All Weapons Wheel** | [`all-weapons/`](all-weapons/) | Lifts the inventory slot-capacity gate (`0x08F77FF`) and keeps all weapons/melees + Signature tier in the native weapon wheel |
 | **Calm Haze** | [`calm-haze/`](calm-haze/) | Softens excessive heat haze |
 | **Camera Back** | [`camera-back/`](camera-back/) | Keeps first-person view active after using the phone |
 | **Earth After Humans** | [`earth-after-humans/`](earth-after-humans/) | Empty-world mode (removes people, traffic, parked cars, trains, boats, police, far lights, and urban ambience) |
@@ -14,6 +15,7 @@ A collection of small, standalone **ViceHook / ModMenu (Kerosene ABI)** single-p
 | **Let Go** | [`let-go/`](let-go/) | Prevents stuck sweat / clock-speed issues |
 | **No HUD** | [`no-hud/`](no-hud/) | Toggles HUD visibility off |
 | **Steady Hands** | [`steady-hands/`](steady-hands/) | Fixes hidden/floating weapons and stuck weapon swaps |
+| **Tactical Optics** | [`tactical-optics/`](tactical-optics/) | Toggleable Night Vision & Thermal optic overlays (`F8`) with live contact rangefinder |
 | **Way Out** | [`way-out/`](way-out/) | Black-screen rescue and hold-to-escape utility |
 
 ## Building
