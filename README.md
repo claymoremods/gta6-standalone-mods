@@ -14,6 +14,7 @@ A collection of small, standalone **ViceHook / ModMenu (Kerosene ABI)** single-p
 | **Far Shots** | [`far-shots/`](far-shots/) | Allows scoped shots to register on distant pedestrians |
 | **Let Go** | [`let-go/`](let-go/) | Prevents stuck sweat / clock-speed issues |
 | **No HUD** | [`no-hud/`](no-hud/) | Toggles HUD visibility off |
+| **No Kill Effect** | [`no-kill-effect/`](no-kill-effect/) | Blocks jarring kill/death slow-mo and screen effects |
 | **Steady Hands** | [`steady-hands/`](steady-hands/) | Fixes hidden/floating weapons and stuck weapon swaps |
 | **Street Race** | [`street-race/`](street-race/) | Shareable plain-text tracks, solo time trials, and community UDP host/join lobby |
 | **Tactical Optics** | [`tactical-optics/`](tactical-optics/) | Toggleable Night Vision & Thermal optic overlays (`F8`) with live contact rangefinder |
