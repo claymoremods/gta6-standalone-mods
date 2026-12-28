@@ -1,0 +1,7 @@
+#!/bin/bash
+# rehearse-nohud.sh: install-nohud.sh on a copy (D:\Games\test-nohud, removed at the end)
+D=/d/Games/test-nohud; [ -e $D ] && { echo "$D is there already"; exit 1; }; S="$(cd "$(dirname "$0")"; pwd)/install-nohud.sh"; I=/d/Games/vodka; mkdir -p $D/mods $D/backups $D/data/7952987A; cp -p $I/vodka.exe $I/vodka.pdb $D/; cp -rp $I/data/7952987A/saves $D/data/7952987A/; export VODKA_HOME=$D; bad=0; sums() { (cd $D; find . -path ./backups -prune -o -type f -exec sha256sum {} + | sort -k2); }; was="$(sums)"
+no() { local b="$(sums)" o; if o=$(bash "$S" $2 2>&1); then echo "BAD  did not refuse: $1"; bad=1; elif [ "$b" = "$(sums)" ] && [[ "$o" != *"is open"* ]]; then echo "ok   refused: $1 ($(echo "$o" | tail -1))"; else echo "BAD  $1: $o"; bad=1; fi; }
+no "undo first" --undo; echo x >> $D/vodka.exe; no "another Vodka" --install; cp -p $I/vodka.exe $D/; mv $D/data $D/d2; no "no saves" --install; mv $D/d2 $D/data
+bash "$S" --install || bad=1; bash "$S"; no "a second install" --install; [ $(diff <(echo "$was") <(sums) | grep -c '^>') = 3 ] && echo "ok   two files changed, one new" || { echo "BAD  other files"; bad=1; }; echo x >> $D/mods/NoHud.asi; no "undo over a changed add-on" --undo; cp "$(dirname "$S")/../ready/no-hud-0.1/NoHud.asi" $D/mods/
+bash "$S" --undo || bad=1; [ "$was" = "$(sums)" ] && echo "ok   out again byte for byte" || { echo "BAD  not as before"; bad=1; }; rm -r $D; [ $bad = 0 ] && echo "REHEARSAL GOOD" || echo "REHEARSAL BAD"

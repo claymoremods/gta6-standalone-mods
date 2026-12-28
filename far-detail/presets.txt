@@ -1,0 +1,702 @@
+rage__fwSettingsPresetsCollection
+  presets
+    Item
+      key = 0xCAFED00D
+      system
+        graphics
+          ambientLightingQuality
+            = = Medium
+          directionalShadowQuality
+            = = High
+          fsrQuality = 2
+          globalIlluminationQuality
+            = = Medium
+          hairQuality
+            = = High
+          lightingQuality
+            = = Medium
+          localShadowQuality
+            = = High
+          mirrorQuality
+            = = High
+          particleQuality
+            = = Medium
+          reflectionQuality
+            = = Low
+          subsurfaceScatterQuality
+            = = Medium
+          taa
+            = = High
+          tessellation
+            = = High
+          textureQuality
+            = = High
+          volumetricsQuality
+            = = Custom
+          waterQuality
+            = = Custom
+        advancedGraphics
+          asyncComputeEnabled = True
+          bvhQuality
+            = = High
+          deepsurfaceQuality
+            = = High
+          directionalScreenSpaceShadowQuality = 0
+          decorationResolutionShift = 0
+          hairGpuMemoryBudget
+            = = High
+          hairSimulationQuality
+            = = High
+          lodScale = 1
+          motionBlurLimit = 16
+          particleLightingQuality
+            = = High
+          POMQuality
+            = = Medium
+          scatteringVolumeQuality
+            = = Medium
+          shadowAlphaShadowQuality
+            = = Medium
+          shadowAlphaTintedShadows = True
+          shadowGrassShadows
+            = = Medium
+          shadowParticleShadows = True
+          shadowSoftShadows
+            = = High
+          sharpenEnabled = True
+          ssroSampleCount = 2
+          terrainQuality
+            = = Medium
+          terrainShadowQuality
+            = = Medium
+          textureStreamingQuality
+            = = Medium
+          timecycleQuality
+            = = Medium
+          transferQueuesEnabled = True
+          treeQuality
+            = = Medium
+          treeTessellationEnabled = False
+          imposterQuality
+            = = Medium
+          vehicleMaxTextureQuality
+            = = Ultra
+          vehicleHDCount = 2
+          volumetricsLightingQuality
+            = = Medium
+          volumetricsRaymarchQuality
+            = = Medium
+          volumetricsRaymarchResolutionUnclamped = False
+          waterLightingQuality
+            = = High
+          waterReflectionResX = 512
+          waterReflectionResY = 256
+          waterReflectionSSR = True
+          waterSimulationQuality
+            = = High
+          waterSurfaceWaveSimQuality
+            = = High
+          weaponMaxTextureQuality
+            = = Medium
+          worldHeightShadowQuality = 0
+          vrsEnabled = False
+        video
+          pauseOnFocusLoss = False
+          resolutionFullscreen
+            width = 3840
+            height = 2160
+          tripleBuffered = False
+          frameRateLimit = 30
+          vSync = 2
+        videoCardDescription
+          = = PlayStation5
+        ai
+          behavior
+            = = High
+          components
+            = = High
+          motion
+            = = High
+          timeslicing
+            = = High
+        audio
+          voiceBudget
+            = = High
+          ambisonicBudget
+            = = High
+          environmentGroups
+            = = High
+          environmentMetrics
+            = = High
+          lowFrequencySoundUpdate = False
+        population
+          pedDensity
+            = = High
+          vehicleDensity
+            = = High
+        physics
+          quality
+            = = High
+    Item
+      key = 0xDEADBEEF
+      system
+        graphics
+          ambientLightingQuality
+            = = Medium
+          directionalShadowQuality
+            = = Medium
+          fsrQuality = 0
+          globalIlluminationQuality
+            = = Medium
+          hairQuality
+            = = Medium
+          lightingQuality
+            = = Medium
+          localShadowQuality
+            = = Low
+          mirrorQuality
+            = = High
+          particleQuality
+            = = Medium
+          reflectionQuality
+            = = Low
+          subsurfaceScatterQuality
+            = = Medium
+          taa
+            = = High
+          tessellation
+            = = Low
+          textureQuality
+            = = Medium
+          volumetricsQuality
+            = = Custom
+          waterQuality
+            = = Custom
+        advancedGraphics
+          asyncComputeEnabled = True
+          bvhQuality
+            = = Low
+          deepsurfaceQuality
+            = = High
+          directionalScreenSpaceShadowQuality = 0
+          decorationResolutionShift = 1
+          grassLod = 0.8
+          hairGpuMemoryBudget
+            = = Low
+          hairSimulationQuality
+            = = Low
+          lodScale = 1
+          manualMipBias = -1.5
+          motionBlurLimit = 16
+          particleLightingQuality
+            = = Low
+          POMQuality
+            = = Medium
+          scatteringVolumeQuality
+            = = Medium
+          shadowAlphaShadowQuality
+            = = Low
+          shadowAlphaTintedShadows = False
+          shadowGrassShadows
+            = = Low
+          shadowParticleShadows = True
+          shadowSoftShadows
+            = = High
+          sharpenEnabled = True
+          ssroSampleCount = 2
+          terrainQuality
+            = = Low
+          terrainShadowQuality
+            = = Medium
+          textureStreamingQuality
+            = = Low
+          timecycleQuality
+            = = Low
+          transferQueuesEnabled = True
+          treeQuality
+            = = Low
+          treeTessellationEnabled = False
+          imposterQuality
+            = = Low
+          vehicleMaxTextureQuality
+            = = Medium
+          vehicleHDCount = 0
+          volumetricsLightingQuality
+            = = Low
+          volumetricsRaymarchQuality
+            = = Medium
+          volumetricsRaymarchResolutionUnclamped = False
+          waterLightingQuality
+            = = High
+          waterReflectionResX = 512
+          waterReflectionResY = 256
+          waterReflectionSSR = True
+          waterSimulationQuality
+            = = Medium
+          waterSurfaceWaveSimQuality
+            = = Medium
+          waterTessellationQuality
+            = = Low
+          weaponMaxTextureQuality
+            = = Low
+          worldHeightShadowQuality = 0
+          vrsEnabled = False
+        video
+          pauseOnFocusLoss = False
+          resolutionFullscreen
+            width = 1920
+            height = 1080
+          uiResolution
+            width = 3840
+            height = 2160
+          uiOverlay = True
+          tripleBuffered = False
+          frameRateLimit = 30
+          vSync = 2
+        videoCardDescription
+          = = Xbox Series S
+        ai
+          behavior
+            = = Medium
+          components
+            = = Medium
+          motion
+            = = Medium
+          timeslicing
+            = = Medium
+        audio
+          voiceBudget
+            = = High
+          ambisonicBudget
+            = = High
+          environmentGroups
+            = = High
+          environmentMetrics
+            = = High
+          lowFrequencySoundUpdate = False
+        population
+          pedDensity
+            = = Medium
+          vehicleDensity
+            = = Medium
+        physics
+          quality
+            = = Medium
+    Item
+      key = 0xBEEFBABE
+      system
+        graphics
+          ambientLightingQuality
+            = = Medium
+          directionalShadowQuality
+            = = High
+          fsrQuality = 2
+          globalIlluminationQuality
+            = = Medium
+          hairQuality
+            = = High
+          lightingQuality
+            = = Medium
+          localShadowQuality
+            = = High
+          mirrorQuality
+            = = High
+          particleQuality
+            = = Medium
+          reflectionQuality
+            = = Low
+          subsurfaceScatterQuality
+            = = Medium
+          taa
+            = = High
+          tessellation
+            = = High
+          textureQuality
+            = = High
+          volumetricsQuality
+            = = Custom
+          waterQuality
+            = = Custom
+        advancedGraphics
+          asyncComputeEnabled = True
+          bvhQuality
+            = = High
+          deepsurfaceQuality
+            = = High
+          directionalScreenSpaceShadowQuality = 0
+          decorationResolutionShift = 0
+          hairGpuMemoryBudget
+            = = High
+          hairSimulationQuality
+            = = High
+          lodScale = 1
+          motionBlurLimit = 16
+          particleLightingQuality
+            = = High
+          POMQuality
+            = = Medium
+          scatteringVolumeQuality
+            = = Medium
+          shadowAlphaShadowQuality
+            = = Medium
+          shadowAlphaTintedShadows = True
+          shadowGrassShadows
+            = = Medium
+          shadowParticleShadows = True
+          shadowSoftShadows
+            = = High
+          sharpenEnabled = True
+          ssroSampleCount = 2
+          terrainQuality
+            = = Medium
+          terrainShadowQuality
+            = = Medium
+          textureStreamingQuality
+            = = Medium
+          timecycleQuality
+            = = Medium
+          transferQueuesEnabled = True
+          treeQuality
+            = = Medium
+          treeTessellationEnabled = False
+          imposterQuality
+            = = Medium
+          vehicleMaxTextureQuality
+            = = Ultra
+          vehicleHDCount = 2
+          volumetricsLightingQuality
+            = = Medium
+          volumetricsRaymarchQuality
+            = = Medium
+          volumetricsRaymarchResolutionUnclamped = False
+          waterLightingQuality
+            = = High
+          waterReflectionResX = 512
+          waterReflectionResY = 256
+          waterReflectionSSR = True
+          waterSimulationQuality
+            = = High
+          waterSurfaceWaveSimQuality
+            = = High
+          weaponMaxTextureQuality
+            = = Medium
+          worldHeightShadowQuality = 0
+          vrsEnabled = False
+        video
+          pauseOnFocusLoss = False
+          resolutionFullscreen
+            width = 3840
+            height = 2160
+          tripleBuffered = False
+          frameRateLimit = 30
+          vSync = 2
+        videoCardDescription
+          = = Xbox Series X
+        ai
+          behavior
+            = = High
+          components
+            = = High
+          motion
+            = = High
+          timeslicing
+            = = High
+        audio
+          voiceBudget
+            = = High
+          ambisonicBudget
+            = = High
+          environmentGroups
+            = = High
+          environmentMetrics
+            = = High
+          lowFrequencySoundUpdate = False
+        population
+          pedDensity
+            = = High
+          vehicleDensity
+            = = High
+        physics
+          quality
+            = = High
+    Item
+      key = 0xCAFEBABE
+      system
+        graphics
+          ambientLightingQuality
+            = = Medium
+          directionalShadowQuality
+            = = Low
+          fsrQuality = 2
+          globalIlluminationQuality
+            = = High
+          hairQuality
+            = = High
+          lightingQuality
+            = = Medium
+          localShadowQuality
+            = = Low
+          mirrorQuality
+            = = High
+          particleQuality
+            = = Medium
+          reflectionQuality
+            = = Low
+          subsurfaceScatterQuality
+            = = Medium
+          taa
+            = = High
+          tessellation
+            = = High
+          textureQuality
+            = = High
+          volumetricsQuality
+            = = Custom
+          waterQuality
+            = = Custom
+        advancedGraphics
+          asyncComputeEnabled = True
+          bvhQuality
+            = = Ultra
+          deepsurfaceQuality
+            = = High
+          directionalScreenSpaceShadowQuality = 0
+          decorationResolutionShift = 0
+          hairGpuMemoryBudget
+            = = High
+          hairSimulationQuality
+            = = High
+          lodScale = 1
+          motionBlurLimit = 16
+          motionBlurScale = 1.5
+          particleLightingQuality
+            = = High
+          POMQuality
+            = = Medium
+          rtDirectionalShadows
+            = = High
+          rtLocalShadows
+            = = High
+          rtLODLightShadows = True
+          scatteringVolumeQuality
+            = = Medium
+          shadowAlphaShadowQuality
+            = = High
+          shadowAlphaTintedShadows = True
+          shadowGrassShadows
+            = = Medium
+          shadowParticleShadows = True
+          shadowSoftShadows
+            = = High
+          sharpenEnabled = True
+          ssroSampleCount = 2
+          terrainQuality
+            = = Medium
+          terrainShadowQuality
+            = = Medium
+          textureStreamingQuality
+            = = Medium
+          timecycleQuality
+            = = Medium
+          transferQueuesEnabled = True
+          treeQuality
+            = = Medium
+          treeTessellationEnabled = False
+          imposterQuality
+            = = Medium
+          vehicleMaxTextureQuality
+            = = Ultra
+          vehicleHDCount = 2
+          volumetricsLightingQuality
+            = = Medium
+          volumetricsRaymarchQuality
+            = = Medium
+          volumetricsRaymarchResolutionUnclamped = False
+          waterLightingQuality
+            = = High
+          waterReflectionResX = 512
+          waterReflectionResY = 256
+          waterReflectionSSR = True
+          waterSimulationQuality
+            = = High
+          waterSurfaceWaveSimQuality
+            = = High
+          weaponMaxTextureQuality
+            = = Medium
+          worldHeightShadowQuality = 0
+          vrsEnabled = False
+        video
+          pauseOnFocusLoss = False
+          resolutionFullscreen
+            width = 3840
+            height = 2160
+          tripleBuffered = False
+          frameRateLimit = 30
+          vSync = 2
+        videoCardDescription
+          = = PlayStation5 Pro
+        ai
+          behavior
+            = = High
+          components
+            = = High
+          motion
+            = = High
+          timeslicing
+            = = High
+        audio
+          voiceBudget
+            = = High
+          ambisonicBudget
+            = = High
+          environmentGroups
+            = = High
+          environmentMetrics
+            = = High
+          lowFrequencySoundUpdate = False
+        population
+          pedDensity
+            = = High
+          vehicleDensity
+            = = High
+        physics
+          quality
+            = = High
+    Item
+      key = 0x7C3F7B63
+      system
+        graphics
+          ambientLightingQuality
+            = = Low
+          directionalShadowQuality
+            = = Low
+          hairQuality
+            = = Low
+          lightingQuality
+            = = Low
+          localShadowQuality
+            = = Low
+          mirrorQuality
+            = = Low
+          particleQuality
+            = = Low
+          reflectionQuality
+            = = Low
+          taa
+            = = Medium
+          tessellation
+            = = Low
+          textureQuality
+            = = Low
+          volumetricsQuality
+            = = Custom
+          waterQuality
+            = = Custom
+        advancedGraphics
+          asyncComputeEnabled = False
+          bvhQuality
+            = = Low
+          damageModelsEnabled = False
+          decalQuality
+            = = Low
+          deepsurfaceQuality
+            = = Low
+          decorationResolutionShift = 1
+          grassLod = 0.5
+          hairGpuMemoryBudget
+            = = Low
+          hairSimulationQuality
+            = = Low
+          lodScale = 0.75
+          motionBlur = False
+          motionBlurLimit = 16
+          particleLightingQuality
+            = = Low
+          POMQuality
+            = = Low
+          scatteringVolumeQuality
+            = = Low
+          shadowAlphaShadowQuality
+            = = Low
+          shadowAlphaTintedShadows = False
+          shadowGrassShadows
+            = = Low
+          shadowParticleShadows = False
+          shadowSoftShadows
+            = = Low
+          ssroSampleCount = 2
+          terrainQuality
+            = = Low
+          terrainShadowQuality
+            = = Low
+          textureStreamingQuality
+            = = Low
+          timecycleQuality
+            = = Low
+          transferQueuesEnabled = False
+          treeQuality
+            = = Low
+          treeTessellationEnabled = False
+          imposterQuality
+            = = Low
+          vehicleMaxTextureQuality
+            = = Medium
+          vehicleHDCount = 0
+          volumetricsLightingQuality
+            = = Low
+          volumetricsRaymarchQuality
+            = = Low
+          volumetricsRaymarchResolutionUnclamped = False
+          waterLightingQuality
+            = = Low
+          waterReflectionSSR = False
+          waterSimulationQuality
+            = = Low
+          waterSurfaceWaveSimQuality
+            = = Medium
+          waterTessellationQuality
+            = = Low
+          weaponMaxTextureQuality
+            = = Low
+          worldHeightShadowQuality = 0
+        video
+          resolutionFullscreen
+            width = 1280
+            height = 720
+          resolutionWindowed
+            width = 1280
+            height = 720
+          tripleBuffered = False
+          frameRateLimit = 30
+          vSync = 1
+          windowed
+            = = Windowed
+        videoCardDescription
+          = = SafeMode
+        ai
+          behavior
+            = = High
+          components
+            = = High
+          motion
+            = = High
+          timeslicing
+            = = High
+        audio
+          voiceBudget
+            = = High
+          ambisonicBudget
+            = = High
+          environmentGroups
+            = = High
+          environmentMetrics
+            = = High
+          lowFrequencySoundUpdate = False
+        population
+          pedDensity
+            = = High
+          vehicleDensity
+            = = High
+        physics
+          quality
+            = = High

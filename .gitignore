@@ -1,0 +1,9 @@
+build/
+target/
+*.asi
+*.obj
+*.lib
+*.exp
+*.dll
+*.pdb
+*.exe
